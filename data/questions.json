@@ -1,0 +1,22 @@
+[
+  {"id": "q1_introvert", "text": "I consider myself an introvert.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q2_novelty", "text": "I seek novelty and adventure.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q3_rules", "text": "I follow rules and schedules strictly.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "one_minus_scale_0_1"},
+  {"id": "q4_sensitive_art", "text": "I am emotionally sensitive to art & music.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q5_crowds", "text": "I feel comfortable in large crowds.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "one_minus_scale_0_1"},
+  {"id": "q6_daydream", "text": "I often day-dream or get lost in thought.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q7_cosy_home", "text": "I prefer cosy nights at home over going out.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q8_decision_speed", "text": "I make decisions quickly.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "one_minus_scale_0_1"},
+  {"id": "q9_spicy_food", "text": "I enjoy spicy / exotic food.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q10_notice_changes", "text": "I notice small changes in my environment.", "type": "likert_1_5", "choices": [1,2,3,4,5], "mapping_rule": "scale_0_1"},
+  {"id": "q11_gender", "text": "Gender", "type": "single_choice", "choices": ["Female", "Male", "Non-binary", "Prefer not to say"], "mapping_rule": "one_hot_4"},
+  {"id": "q12_age", "text": "Age", "type": "single_choice", "choices": ["<18", "18-24", "25-34", "35-44", "45-54", "55+"], "mapping_rule": "ordinal_0_1"},
+  {"id": "q13_climate", "text": "Climate I live in", "type": "single_choice", "choices": ["Tropical", "Dry", "Temperate", "Cold"], "mapping_rule": "one_hot_4"},
+  {"id": "q14_day_setting", "text": "Typical day setting", "type": "single_choice", "choices": ["Office/indoors", "Outdoor/field", "Mixed"], "mapping_rule": "one_hot_3"},
+  {"id": "q15_exercise", "text": "Exercise frequency", "type": "single_choice", "choices": ["Never", "1-2×/wk", "3-4×/wk", "5+×/wk"], "mapping_rule": "ordinal_0_1"},
+  {"id": "q16_evening", "text": "Evening activity", "type": "single_choice", "choices": ["Netflix & chill", "Social events", "Gym/sports", "Reading"], "mapping_rule": "one_hot_4"},
+  {"id": "q17_style", "text": "Fashion style", "type": "single_choice", "choices": ["Minimal/classic", "Bold/trendy", "Vintage", "Comfort/casual"], "mapping_rule": "one_hot_4"},
+  {"id": "q18_memory", "text": "Scent memory", "type": "multi_select", "choices": ["mother’s perfume", "father’s aftershave", "bakery", "nature", "none"], "mapping_rule": "multi_hot_5"}
+]
+
+

@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  scentai:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./model:/app/model
+      - ./data:/app/data
+      - ./fra_cleaned.csv:/app/fra_cleaned.csv
+
+
+
+
+
+
